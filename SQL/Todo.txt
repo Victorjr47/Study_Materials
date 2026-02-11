@@ -1,0 +1,5 @@
+The file contains 100s of queries 
+I want you to convert the queries into questions using chatgpt or AI bots
+try to answer the questions
+
+the second pdf got additional topics such as stored procedure and triggers 
